@@ -1,0 +1,32 @@
+.update-banner {
+    position: fixed;
+    z-index: 1000;
+    top: max(8px, env(safe-area-inset-top));
+    right: max(8px, env(safe-area-inset-right));
+    left: max(8px, env(safe-area-inset-left));
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 8px 8px 16px;
+    border-radius: 12px;
+    background: CanvasText;
+    color: Canvas;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.3);
+}
+
+.update-banner span {
+    flex: 1;
+}
+
+.update-banner button {
+    padding: 6px 12px;
+    border: 0;
+    border-radius: 8px;
+    background: Canvas;
+    color: CanvasText;
+    font: inherit;
+}
+
+.update-banner button:disabled {
+    opacity: 0.6;
+}
